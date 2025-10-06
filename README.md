@@ -1,7 +1,6 @@
 <div align="center">
   <img src="gitlogo.png" alt="SignLess Logo" width="200">
   
-  # SignLess
   
   Passwordless authentication for Solana using micro-transactions. No signatures, no popups, just a simple wallet transfer for instant authentication.
 </div>
